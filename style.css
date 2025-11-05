@@ -1,4 +1,7 @@
-
+body{
+    background-color: antiquewhite;
+}
+ 
  header {
     background-color: #292019;
     color:antiquewhite;
@@ -30,6 +33,65 @@ img{
     max-width: 10%;
     min-width: 1%;
     height: auto;
+}
+
+
+#carrousel2{
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    grid-template-rows:1fr 1fr 1fr 1fr;
+    border: solid #292011;
+    
+    max-width: 100%;
+    min-height: 500px;
+    gap:px;
+    margin: 5%;
+    padding: 1%;
+}
+
+#item1{
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+}
+#item2{
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+}
+#item3{
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+}
+#item4{
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+}
+#item5{
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+}
+#item6{
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+}
+#item7{
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+}
+#item8{
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+}
+#item9{
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+}
+#item10{
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+}
+#item11{
+    border-left: 1px solid black;
+    border-top: 1px solid black;
 }
 
 
