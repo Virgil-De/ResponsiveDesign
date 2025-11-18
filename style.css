@@ -29,71 +29,83 @@ header a {
     color: antiquewhite;
 }
 
-img{
+#logo{
     max-width: 10%;
     min-width: 1%;
     height: auto;
 }
 
 
-#carrousel2{
+/* Trombinoscope */
+.trombinoscope-section {
+    margin-bottom: 28px;
+}
+
+.trombi-grid {
     display: grid;
-    grid-template-columns:1fr 1fr 1fr 1fr;
-    grid-template-rows:1fr 1fr 1fr 1fr;
-    border: solid #292011;
-    
-    max-width: 100%;
-    min-height: 500px;
-    gap:px;
-    margin: 5%;
-    padding: 1%;
+    /* Mobile par défaut : 1 colonne */
+    grid-template-columns: repeat(1, 1fr);
+    gap: 12px;
 }
 
-#item1{
-    border-left: 1px solid black;
-    border-top: 1px solid black;
-}
-#item2{
-    border-left: 1px solid black;
-    border-top: 1px solid black;
-}
-#item3{
-    border-left: 1px solid black;
-    border-top: 1px solid black;
-}
-#item4{
-    border-left: 1px solid black;
-    border-top: 1px solid black;
-}
-#item5{
-    border-left: 1px solid black;
-    border-top: 1px solid black;
-}
-#item6{
-    border-left: 1px solid black;
-    border-top: 1px solid black;
-}
-#item7{
-    border-left: 1px solid black;
-    border-top: 1px solid black;
-}
-#item8{
-    border-left: 1px solid black;
-    border-top: 1px solid black;
-}
-#item9{
-    border-left: 1px solid black;
-    border-top: 1px solid black;
-}
-#item10{
-    border-left: 1px solid black;
-    border-top: 1px solid black;
-}
-#item11{
-    border-left: 1px solid black;
-    border-top: 1px solid black;
+/* Tablette : 2 colonnes */
+@media (min-width: 425px) {
+    .trombi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
+/* Tablette : 4 colonnes */
+@media (min-width: 768px) {
+    .trombi-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Desktop large : 6 colonnes */
+@media (min-width: 1024px) {
+    .trombi-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+}
+
+.trombi-item {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    border: solid 3px rgb(83, 50, 23);
+}
+
+table {
+    border-collapse: collapse;
+    border: 2px solid rgb(83 50 23);
+    font-family: sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    margin: 0 auto;
+    margin-top: 20px;
+    background-color: bisque;
+  }
+
+  thead,
+  
+  th,
+  td {
+    border: 1px solid rgb(83, 50, 23);
+    padding: 8px 10px;
+  }
+  
+  td:last-of-type {
+    text-align: center;
+  }
+
+
+@media (max-width: 425px) {
+        table, .colone-desc {
+        display: none;
+    }
 
 footer {
     background-color: #292019;
