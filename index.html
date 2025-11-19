@@ -13,8 +13,16 @@
   <header>
     <img src="images\logowestern.png" id="logo">
     <h1>Welcome to the Ranch</h1>
-    <nav>
-      <ul>
+
+    <nav class="navbar">
+      <input type="checkbox" id="menu-h">
+      <label for="menu-h" class="hamburger">
+       <span></span>
+       <span></span>
+       <span></span>
+      </label>
+
+      <ul class="nav-links">
         <li><a href="ranch.html">The Ranch</a></li>
         <li><a href="informations.html">Informations</a></li>
         <li><a href="alentours.html">Les Alentours</a></li>
@@ -51,8 +59,8 @@
       <tr>
         <th scope="col" class="tab">Produits</th>
         <th scope="col" class="tab">Prix</th>
-        <th scope="col" class="tab" class="colone-desc">Description</th>
-        <th scope="col" class="tab">Quantité</th>
+        <th scope="col" class="colone-desc" class="tab">Description</th>
+        <th scope="col" class="disp" class="tab">Quantité</th>
       </tr>
       
     </thread>
@@ -62,21 +70,21 @@
         <th scope="row">Visite</th>
         <td>45€</td>
         <td class="colone-desc">Visitez notre ranch et profitez d'un bon bol d'air frais</td>
-        <td>15 disponibles</td>
+        <td class="disp">15 disponibles</td>
       </tr>
 
       <tr>
         <th scope="row">Chevaux</th>
         <td>1050€</td>
         <td class="colone-desc">Faites la rencontres de nos aimaux d'élevage et trouver votre futur compagnion</td>
-        <td>6 disponibles</td>
+        <td class="disp">6 disponibles</td>
       </tr>
 
       <tr></tr>
         <th scope="row">Selles</th>
         <td>300€</td>
         <td class="colone-desc">En fonction de votre utilisation, trouver l'équipement qu'il vous convient</td>
-        <td>13 disponibles</td>
+        <td class="disp">13 disponibles</td>
       </tr>
    </tbody>
   </table>

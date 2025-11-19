@@ -35,6 +35,50 @@ header a {
     height: auto;
 }
 
+#menu-h{
+    display:none;
+}
+
+@media (max-width: 768px) {
+    .nav-links{
+        position: absolute;
+        top:100px;
+        right:0;
+        background: antiquewhite;
+        color: #292019;
+        flex-direction: column;
+        width: 100%;
+        display: none;
+        padding: 20px 0;
+        gap: 20px;
+        text-align: center;
+        z-index: 999;
+    }
+    .nav-links a {
+        color: #292019;
+    }
+
+#menu-h:checked ~ .nav-links {
+    display: flex;
+}
+
+.hamburger {
+    display: block;
+    font-size: 30px;
+    cursor: pointer;
+}
+.hamburger span {
+    width: 30px;
+    height: 3px;
+    background-color: antiquewhite;
+    display: block;
+    margin-bottom: 10px;
+}
+
+header nav ul {
+    display:none;
+}
+}
 
 /* Trombinoscope */
 .trombinoscope-section {
@@ -102,10 +146,17 @@ table {
   }
 
 
-@media (max-width: 425px) {
-        table, .colone-desc {
+@media (max-width: 768px) {
+        th.colone-desc, td.colone-desc {
         display: none;
     }
+}
+
+@media (max-width: 425px) {
+    th.disp, td.disp {
+    display: none;
+}
+}
 
 footer {
     background-color: #292019;
